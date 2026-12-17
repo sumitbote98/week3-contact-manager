@@ -1,14 +1,14 @@
-# 📞 Contact Management System
+#  Contact Management System
 
 ---
 
-## 📌 Project Description
+##  Project Description
 
 A comprehensive contact management system built using Python. This project uses **functions and dictionaries** to store and manage contact details efficiently. It supports CRUD operations, search functionality, and data persistence using JSON.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 * Implement Python functions for modular programming
 * Use dictionaries for structured data storage
@@ -18,7 +18,7 @@ A comprehensive contact management system built using Python. This project uses 
 
 ---
 
-## 🧠 What I Learned
+##  What I Learned
 
 1. Functions – reusable blocks of code
 2. Dictionaries – key-value data storage
@@ -29,23 +29,23 @@ A comprehensive contact management system built using Python. This project uses 
 
 ---
 
-## ✨ Features
+##  Features
 
-* ✅ Add new contacts with validation
-* ✅ Search contacts (partial matching)
-* ✅ Update contact details
-* ✅ Delete contacts
-* ✅ Display all contacts
-* ✅ Save contacts to JSON file
-* ✅ Load contacts on startup
-* ✅ Export contacts to CSV
-* ✅ Contact statistics
-* ✅ Email and phone validation
-* ✅ Menu-driven interface
+*  Add new contacts with validation
+*  Search contacts (partial matching)
+*  Update contact details
+*  Delete contacts
+*  Display all contacts
+*  Save contacts to JSON file
+*  Load contacts on startup
+*  Export contacts to CSV
+*  Contact statistics
+*  Email and phone validation
+*  Menu-driven interface
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ```bash
 cd week3-contact-manager
@@ -60,7 +60,7 @@ python test_contacts.py
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 week3-contact-manager/
@@ -78,7 +78,7 @@ week3-contact-manager/
 
 ---
 
-## 📊 Data Structure
+##  Data Structure
 
 ```python
 contacts = {
@@ -91,9 +91,9 @@ contacts = {
 }
 ```
 
----
 
-## 📋 Sample Menu
+
+##  Sample Menu
 
 ```
 1. Add Contact
@@ -108,7 +108,7 @@ contacts = {
 
 ---
 
-## 📈 Sample Output
+##  Sample Output
 
 ```
 Search Results for 'john':
@@ -122,17 +122,13 @@ Found 1 contact
 
 ---
 
-## 📸 Screenshots
-
-### 🔹 Main Menu
+##  Screenshots
 
 ![all](w3.png)
 
-
-
 ---
 
-## ⚠️ Challenges & Solutions
+##  Challenges & Solutions
 
 **Challenge:** Duplicate contacts
 **Solution:** Prevented duplicates using dictionary keys
@@ -147,8 +143,7 @@ Found 1 contact
 **Solution:** Used JSON file handling
 
 ---
-
-## 🧪 Testing
+##  Testing
 
 * Tested add, search, update, delete
 * Tested invalid inputs
@@ -157,7 +152,7 @@ Found 1 contact
 
 ---
 
-## ✅ Technical Requirements Completed
+##  Technical Requirements Completed
 
 ✔ Dictionary used for storage
 ✔ Separate functions for CRUD
@@ -170,13 +165,13 @@ Found 1 contact
 
 ---
 
-## 🧠 Conclusion
+##  Conclusion
 
 This project demonstrates how Python can be used to build a real-world contact management system. It improves understanding of functions, dictionaries, file handling, and validation.
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 * Add GUI (Tkinter)
 * Add login system
